@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FullStack_MERN_Project_SocialMedia
 
 # MERN Social
@@ -21,3 +22,7 @@ A simple social media application with users, posts, likes and comments - develo
    - To run the application for development, run ```  npm run development  ``` or ``` yarn development ```
 4. Open [localhost:3000](http://localhost:3000/) in the browser
 ---- 
+=======
+# Social-media-project
+this is my second program
+>>>>>>> d04b8d50cba636867cb09184655112d63f7b8ab7
